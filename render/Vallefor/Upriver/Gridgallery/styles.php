@@ -2,7 +2,7 @@
 if (!defined("EVA_READY_TO_FIRE")) die();
 
 return [
-    'name' => 'Gridgallery',
+    'name' => 'Upriver gridgallery',
     '_stylesVersion' => 2,
     'breakpoints' => [
         'enabled' => ['bp1'],

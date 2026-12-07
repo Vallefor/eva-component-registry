@@ -1,9 +1,9 @@
-# Upriver EVA Components
+# Vallefor EVA Components
 
-Репозиторий компонентов для **Магазина компонентов EVA CMS** (`vendor: upriver`).
+Репозиторий компонентов для **Магазина компонентов EVA CMS** (`vendor: vallefor`).
 
 ## Компоненты
-- `upriver-gridgallery` — Gridgallery
+- `vallefor-upriver-gridgallery` — Upriver gridgallery
 
 ## Проверка и публикация
 ```bash

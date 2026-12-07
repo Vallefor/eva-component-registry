@@ -1,7 +1,7 @@
 {
     "schema_version": 1,
-    "vendor": "upriver",
-    "name": "Upriver EVA Components",
+    "vendor": "vallefor",
+    "name": "Vallefor EVA Components",
     "description": "",
     "license": "MIT",
     "requires": {
@@ -9,10 +9,10 @@
         "php": ">=8.1"
     },
     "components": {
-        "upriver-gridgallery": {
-            "name": "Gridgallery",
+        "vallefor-upriver-gridgallery": {
+            "name": "Upriver gridgallery",
             "description": "",
-            "path": "render/Upriver/Gridgallery",
+            "path": "render/Vallefor/Upriver/Gridgallery",
             "tags": [],
             "depends": [],
             "is_internal": false

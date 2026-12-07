@@ -8,7 +8,7 @@ return new class extends Molecule {
 	public function __construct()
 	{
 		parent::__construct();
-		$this->setCode("upriver_gridgallery")
+		$this->setCode("vallefor_upriver_gridgallery")
 			->setComponentType("upriver-gridgallery")
 			->setName("Галерея сеткой 2")
 			->setMdiIcon("image-multiple")
